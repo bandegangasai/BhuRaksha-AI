@@ -1,0 +1,16 @@
+{
+  "short_name": "BhuRaksha AI",
+  "name": "BhuRaksha AI — Road Safety & Pothole Intelligence",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A0F1D",
+  "theme_color": "#FF6F00",
+  "display": "standalone",
+  "orientation": "portrait"
+}
